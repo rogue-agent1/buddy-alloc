@@ -1,6 +1,8 @@
-# buddy-allocator
+# buddy_alloc
 
-Buddy system memory allocator. Single-file Python CLI, zero dependencies.
+buddy_alloc - Buddy system memory allocator with coalescing.
+
+Zero-dependency, single-file Python CLI.
 
 ## Usage
 
